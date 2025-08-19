@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: resilient-aarav-2be21a30c9-srv
+spec:
+  selector:
+    app: resilient-aarav-2be21a30c9
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
